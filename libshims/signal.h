@@ -111,6 +111,5 @@ int sigwaitinfo(const sigset_t* __set, siginfo_t* __info) __INTRODUCED_IN(23);
 
 __END_DECLS
 
-#include <android/legacy_signal_inlines.h>
 
 #endif
